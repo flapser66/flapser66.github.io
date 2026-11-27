@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.flapser66.leeshoekje",
+        "sha256_cert_fingerprints": ["0E:81:F1:20:87:DA:7D:BF:9C:5A:8F:73:02:E3:05:64:1F:01:F1:25:7C:CE:12:13:27:70:FD:D8:A8:77:7C:C3"]
+      }
+    }]
